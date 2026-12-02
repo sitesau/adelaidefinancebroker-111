@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1063,
+  "structure": "umbrella",
+  "slug": "adelaidefinancebroker-111",
+  "project": "finance-brokers-adelaide-checklist-49bb2a59ffaad06df78a25c45c74",
+  "parent_t1_ref": "adelaidefinancebroker-155",
+  "node_role": "feeder",
+  "money_target": "adelaidefinancebroker.com.au",
+  "primary_kw": "finance brokers adelaide checklist",
+  "intended_url": "https://aumedia.neocities.org/finance-brokers-adelaide-checklist-49bb2a59ffaad06df78a25c45c74/",
+  "tier": "T2",
+  "writeback_nonce": "9a225581ed7730ae",
+  "links": [
+    {
+      "target_url": "http://finance-brokers-adelaide-common-mistakes-40b767fcb9d0073471dc68.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "http://finance-brokers-adelaide-common-mistakes-40b767fcb9d0073471dc68.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
